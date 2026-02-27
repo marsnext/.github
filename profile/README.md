@@ -36,4 +36,5 @@ We solve real engineering problems at the edge — low-bandwidth communication, 
 
 - 🌐 [marsnext.io](https://marsnext.io)
 - 📧 [info@marsnext.io](mailto:info@marsnext.io)
+- 𝕏 [@0xMarsNext](https://x.com/0xMarsNext)
 - 📍 India
